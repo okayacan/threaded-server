@@ -1,0 +1,16 @@
+# build çıktıları
+/build/
+CMakeFiles/
+CMakeCache.txt
+*.cmake
+Makefile
+
+# derlenmiş dosyalar
+*.exe
+*.out
+*.o
+*.obj
+
+# sistem dosyaları
+.DS_Store
+Thumbs.db
